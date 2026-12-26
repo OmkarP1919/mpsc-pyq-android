@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MPSC PYQ</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">मुख्य</string>
+    <string name="nav_mock_tests">मॉक टेस्ट</string>
+    <string name="nav_practice">सराव</string>
+    <string name="nav_analytics">विश्लेषण</string>
+    <string name="nav_profile">प्रोफाइल</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">शुभ प्रभात</string>
+    <string name="greeting_afternoon">शुभ दुपार</string>
+    <string name="greeting_evening">शुभ संध्याकाळ</string>
+    <string name="default_aspirant_name">स्पर्धक</string>
+    <string name="dashboard_subtitle">MPSC गट ब आणि गट क PYQ तयारी</string>
+
+    <!-- Dashboard -->
+    <string name="continue_test">अपूर्ण चाचणी सुरू ठेवा</string>
+    <string name="resume">पुढे सुरू करा</string>
+    <string name="stat_papers">प्रश्नपत्रिका</string>
+    <string name="stat_tests_taken">सोडवलेल्या चाचण्या</string>
+    <string name="stat_practiced">सरावलेले प्रश्न</string>
+    <string name="stat_avg_accuracy">सरासरी अचूकता</string>
+    <string name="stat_overall_score">सरासरी गुण</string>
+    <string name="quick_access">त्वरित प्रवेश</string>
+    <string name="recent_results">अलीकडील निकाल</string>
+    <string name="see_all">सर्व पहा</string>
+
+    <!-- Dashboard Cards -->
+    <string name="card_group_b">गट ब मॉक टेस्ट</string>
+    <string name="card_group_b_sub">2017–2024 PYQ प्रश्नपत्रिका</string>
+    <string name="card_group_c">गट क मॉक टेस्ट</string>
+    <string name="card_group_c_sub">2017–2024 PYQ प्रश्नपत्रिका</string>
+    <string name="card_subject_practice">विषयनिहाय सराव</string>
+    <string name="card_subject_practice_sub">विषयानुरूप प्रश्नसराव</string>
+    <string name="card_results">मागील निकाल</string>
+    <string name="card_results_sub">गुणपत्रक आणि आढावा</string>
+    <string name="card_analytics">कामगिरी विश्लेषण</string>
+    <string name="card_analytics_sub">प्रगती आणि निष्कर्ष</string>
+    <string name="card_bookmarks">बुकमार्क केलेले प्रश्न</string>
+    <string name="card_bookmarks_sub">उजळणीसाठी जतन केलेले</string>
+    <string name="card_incorrect">चुकलेले प्रश्न</string>
+    <string name="card_incorrect_sub">चुकांची वही</string>
+    <string name="card_question_bank">प्रश्नसंच</string>
+    <string name="card_question_bank_sub">शोधा, तपासा आणि आयात करा</string>
+
+    <!-- Empty Bank -->
+    <string name="empty_bank_title">कोणत्याही प्रश्नपत्रिका आयात केलेल्या नाहीत</string>
+    <string name="empty_bank_desc">खऱ्या मागील वर्षांच्या प्रश्नपत्रिकांचा सराव सुरू करण्यासाठी प्रमाणित MPSC PYQ JSON प्रश्नसंच आयात करा. येथे कोणतेही नमुना किंवा बनावट प्रश्न ठेवलेले नाहीत.</string>
+    <string name="import_question_bank">प्रश्नसंच आयात करा</string>
+
+    <!-- Mock Tests -->
+    <string name="group_b">गट ब</string>
+    <string name="group_c">गट क</string>
+    <string name="all_years">सर्व वर्षे</string>
+    <string name="start_test">चाचणी सुरू करा</string>
+    <string name="retake_test">पुन्हा सोडवा</string>
+    <string name="not_attempted">अद्याप सोडवलेली नाही</string>
+    <string name="attempted">सोडवलेली</string>
+    <string name="in_progress">सुरू आहे</string>
+    <string name="custom_mock_test">सानुकूल मॉक टेस्ट</string>
+    <string name="negative_marking">वजा गुण</string>
+    <string name="duration_label">कालावधी</string>
+    <string name="marks_label">गुण</string>
+    <string name="questions_label">प्रश्न</string>
+    <string name="best_score">सर्वोत्तम गुण</string>
+    <string name="no_papers_found">या फिल्टरसाठी प्रश्नपत्रिका सापडली नाही.</string>
+
+    <!-- Exam Engine -->
+    <string name="save_and_next">जतन करा आणि पुढे</string>
+    <string name="previous">मागे</string>
+    <string name="next">पुढे</string>
+    <string name="mark_for_review">पुनरावलोकन</string>
+    <string name="marked_for_review">चिन्हांकित</string>
+    <string name="clear_response">साफ करा</string>
+    <string name="submit_test">सबमिट करा</string>
+    <string name="question_palette">प्रश्न पॅलेट</string>
+    <string name="palette_not_visited">पाहिलेला नाही</string>
+    <string name="palette_not_answered">अनुत्तरित</string>
+    <string name="palette_answered">उत्तर दिलेले</string>
+    <string name="palette_marked">पुनरावलोकनासाठी चिन्हांकित</string>
+    <string name="palette_answered_marked">उत्तर दिलेले व चिन्हांकित</string>
+    <string name="submit_confirm_title">चाचणी सबमिट करायची का?</string>
+    <string name="submit_confirm_body">सबमिट करण्यापूर्वी सारांश तपासा. सबमिट केल्यानंतर उत्तरे बदलता येणार नाहीत.</string>
+    <string name="exit_test_title">चाचणी थांबवून बाहेर पडायचे का?</string>
+    <string name="exit_test_body">तुमची उत्तरे आपोआप जतन केली जातात. वेळ संपेपर्यंत टायमर पार्श्वभूमीत सुरू राहील.</string>
+    <string name="stay_in_test">थांबा</string>
+    <string name="exit_test">जतन करून बाहेर पडा</string>
+    <string name="confirm_submit">आता सबमिट करा</string>
+    <string name="cancel">रद्द करा</string>
+    <string name="time_up_title">वेळ समाप्त झाली</string>
+    <string name="time_up_body">तुमची चाचणी आपोआप सबमिट करण्यात आली आहे.</string>
+
+    <!-- Results & Analysis -->
+    <string name="result_title">चाचणी गुणपत्रक</string>
+    <string name="total_score">एकूण गुण</string>
+    <string name="correct">बरोबर</string>
+    <string name="incorrect">चूक</string>
+    <string name="unattempted">न सोडवलेले</string>
+    <string name="accuracy">अचूकता</string>
+    <string name="attempt_rate">प्रयत्न दर</string>
+    <string name="time_consumed">लागलेला वेळ</string>
+    <string name="avg_time_q">सरासरी / प्रश्न</string>
+    <string name="subject_performance">विषयनिहाय कामगिरी</string>
+    <string name="review_questions">तपशीलवार प्रश्न विश्लेषण</string>
+    <string name="export_pdf">PDF गुणपत्रक निर्यात करा</string>
+    <string name="filter_all">सर्व</string>
+    <string name="your_answer">तुमचे उत्तर</string>
+    <string name="correct_answer">योग्य उत्तर</string>
+    <string name="explanation">स्पष्टीकरण</string>
+    <string name="no_explanation">आयात केलेल्या स्रोतामध्ये स्पष्टीकरण उपलब्ध नाही.</string>
+    <string name="add_explanation">स्पष्टीकरण जोडा</string>
+    <string name="edit_explanation">स्पष्टीकरण संपादित करा</string>
+    <string name="needs_verification">पडताळणी आवश्यक</string>
+    <string name="verified">प्रमाणित</string>
+    <string name="personal_note">वैयक्तिक नोंद</string>
+    <string name="save_note">नोंद जतन करा</string>
+    <string name="add_note">नोंद जोडा</string>
+    <string name="bookmark">बुकमार्क</string>
+    <string name="bookmarked">बुकमार्क केलेले</string>
+
+    <!-- Practice -->
+    <string name="practice_title">विषयनिहाय सराव</string>
+    <string name="practice_mode">सराव मोड</string>
+    <string name="practice_mode_desc">टायमर नाही • त्वरित उत्तर आणि स्पष्टीकरण</string>
+    <string name="exam_mode">परीक्षा मोड</string>
+    <string name="exam_mode_desc">टायमर सुरू • सबमिटनंतर निकाल</string>
+    <string name="random_practice">यादृच्छिक सराव</string>
+    <string name="start_practice">सत्र सुरू करा</string>
+    <string name="check_answer">उत्तर तपासा</string>
+    <string name="finish_practice">पूर्ण करा</string>
+    <string name="practice_summary">सराव सारांश</string>
+
+    <!-- Analytics -->
+    <string name="analytics_title">कामगिरी विश्लेषण</string>
+    <string name="score_progression">गुणांची प्रगती</string>
+    <string name="accuracy_trend">अचूकता कल</string>
+    <string name="strongest_subjects">मजबूत विषय</string>
+    <string name="weakest_subjects">सुधारणा आवश्यक</string>
+    <string name="actionable_insights">उपयुक्त निष्कर्ष</string>
+    <string name="no_analytics_yet">खरे विश्लेषण आणि निष्कर्ष पाहण्यासाठी किमान एक चाचणी पूर्ण करा.</string>
+    <string name="frequently_incorrect">वारंवार चुकणारे विषय</string>
+
+    <!-- Question Bank -->
+    <string name="question_bank_title">प्रश्नसंच</string>
+    <string name="search_hint">मराठी किंवा इंग्रजी प्रश्न शोधा…</string>
+    <string name="export_bank">JSON निर्यात करा</string>
+    <string name="publish_all_verified">प्रमाणित प्रकाशित करा</string>
+    <string name="edit_question">प्रश्न संपादित करा</string>
+    <string name="save_changes">बदल जतन करा</string>
+    <string name="published">प्रकाशित</string>
+    <string name="draft">मसुदा</string>
+
+    <!-- Profile & Settings -->
+    <string name="profile_title">प्रोफाइल आणि सेटिंग्ज</string>
+    <string name="appearance">दिसणे</string>
+    <string name="theme_system">सिस्टम</string>
+    <string name="theme_light">लाईट</string>
+    <string name="theme_dark">डार्क</string>
+    <string name="language">अॅप भाषा</string>
+    <string name="lang_english">English</string>
+    <string name="lang_marathi">मराठी</string>
+    <string name="data_management">प्रश्नसंच आणि डेटा</string>
+    <string name="reset_statistics">चाचणी आकडेवारी रीसेट करा</string>
+    <string name="reset_confirm_title">सर्व चाचणी आकडेवारी रीसेट करायची का?</string>
+    <string name="reset_confirm_body">यामुळे सर्व चाचणी प्रयत्न, उत्तरे आणि विश्लेषण कायमचे हटवले जातील. आयात केलेले प्रश्न आणि बुकमार्क सुरक्षित राहतील.</string>
+    <string name="reset">रीसेट करा</string>
+    <string name="offline_badge">100% ऑफलाईन</string>
+</resources>

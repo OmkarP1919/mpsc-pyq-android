@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MPSC PYQ</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_mock_tests">Mock Tests</string>
+    <string name="nav_practice">Practice</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">Good morning</string>
+    <string name="greeting_afternoon">Good afternoon</string>
+    <string name="greeting_evening">Good evening</string>
+    <string name="default_aspirant_name">Aspirant</string>
+    <string name="dashboard_subtitle">MPSC Group B &amp; C PYQ Preparation</string>
+
+    <!-- Dashboard -->
+    <string name="continue_test">Continue Unfinished Test</string>
+    <string name="resume">Resume</string>
+    <string name="stat_papers">Papers</string>
+    <string name="stat_tests_taken">Tests Taken</string>
+    <string name="stat_practiced">Practiced</string>
+    <string name="stat_avg_accuracy">Avg Accuracy</string>
+    <string name="stat_overall_score">Avg Score</string>
+    <string name="quick_access">Quick Access</string>
+    <string name="recent_results">Recent Test Results</string>
+    <string name="see_all">See all</string>
+
+    <!-- Dashboard Cards -->
+    <string name="card_group_b">Group B Mock Tests</string>
+    <string name="card_group_b_sub">2017–2024 PYQ Papers</string>
+    <string name="card_group_c">Group C Mock Tests</string>
+    <string name="card_group_c_sub">2017–2024 PYQ Papers</string>
+    <string name="card_subject_practice">Subject-wise Practice</string>
+    <string name="card_subject_practice_sub">Topic-focused drills</string>
+    <string name="card_results">Previous Results</string>
+    <string name="card_results_sub">Scorecards &amp; reviews</string>
+    <string name="card_analytics">Performance Analytics</string>
+    <string name="card_analytics_sub">Trends &amp; insights</string>
+    <string name="card_bookmarks">Bookmarked Questions</string>
+    <string name="card_bookmarks_sub">Saved for revision</string>
+    <string name="card_incorrect">Incorrect Questions</string>
+    <string name="card_incorrect_sub">Mistake notebook</string>
+    <string name="card_question_bank">Question Bank</string>
+    <string name="card_question_bank_sub">Search, verify &amp; import</string>
+
+    <!-- Empty Bank -->
+    <string name="empty_bank_title">No Question Papers Imported</string>
+    <string name="empty_bank_desc">Import a verified MPSC PYQ JSON question bank to begin practicing real previous-year papers. No sample or dummy questions are preloaded.</string>
+    <string name="import_question_bank">Import Question Bank</string>
+
+    <!-- Mock Tests -->
+    <string name="group_b">Group B</string>
+    <string name="group_c">Group C</string>
+    <string name="all_years">All Years</string>
+    <string name="start_test">Start Test</string>
+    <string name="retake_test">Retake</string>
+    <string name="not_attempted">Not Attempted</string>
+    <string name="attempted">Attempted</string>
+    <string name="in_progress">In Progress</string>
+    <string name="custom_mock_test">Custom Mock Test</string>
+    <string name="negative_marking">Negative</string>
+    <string name="duration_label">Duration</string>
+    <string name="marks_label">Marks</string>
+    <string name="questions_label">Questions</string>
+    <string name="best_score">Best Score</string>
+    <string name="no_papers_found">No papers match this filter.</string>
+
+    <!-- Exam Engine -->
+    <string name="save_and_next">Save &amp; Next</string>
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+    <string name="mark_for_review">Review</string>
+    <string name="marked_for_review">Marked</string>
+    <string name="clear_response">Clear</string>
+    <string name="submit_test">Submit</string>
+    <string name="question_palette">Question Palette</string>
+    <string name="palette_not_visited">Not Visited</string>
+    <string name="palette_not_answered">Not Answered</string>
+    <string name="palette_answered">Answered</string>
+    <string name="palette_marked">Marked for Review</string>
+    <string name="palette_answered_marked">Answered &amp; Marked</string>
+    <string name="submit_confirm_title">Submit Test?</string>
+    <string name="submit_confirm_body">Please review your attempt summary before submitting. You cannot change answers after submission.</string>
+    <string name="exit_test_title">Pause &amp; Exit Test?</string>
+    <string name="exit_test_body">Your responses are automatically saved. The exam timer will keep running in the background until time expires.</string>
+    <string name="stay_in_test">Stay</string>
+    <string name="exit_test">Save &amp; Exit</string>
+    <string name="confirm_submit">Submit Now</string>
+    <string name="cancel">Cancel</string>
+    <string name="time_up_title">Time Expired</string>
+    <string name="time_up_body">Your test has been automatically submitted.</string>
+
+    <!-- Results & Analysis -->
+    <string name="result_title">Test Scorecard</string>
+    <string name="total_score">Total Score</string>
+    <string name="correct">Correct</string>
+    <string name="incorrect">Incorrect</string>
+    <string name="unattempted">Unattempted</string>
+    <string name="accuracy">Accuracy</string>
+    <string name="attempt_rate">Attempt Rate</string>
+    <string name="time_consumed">Time Taken</string>
+    <string name="avg_time_q">Avg / Question</string>
+    <string name="subject_performance">Subject-wise Performance</string>
+    <string name="review_questions">Detailed Question Analysis</string>
+    <string name="export_pdf">Export PDF Scorecard</string>
+    <string name="filter_all">All</string>
+    <string name="your_answer">Your Answer</string>
+    <string name="correct_answer">Correct Answer</string>
+    <string name="explanation">Explanation</string>
+    <string name="no_explanation">No explanation available in the imported source.</string>
+    <string name="add_explanation">Add Explanation</string>
+    <string name="edit_explanation">Edit Explanation</string>
+    <string name="needs_verification">Needs Verification</string>
+    <string name="verified">Verified</string>
+    <string name="personal_note">Personal Note</string>
+    <string name="save_note">Save Note</string>
+    <string name="add_note">Add Note</string>
+    <string name="bookmark">Bookmark</string>
+    <string name="bookmarked">Bookmarked</string>
+
+    <!-- Practice -->
+    <string name="practice_title">Subject-wise Practice</string>
+    <string name="practice_mode">Practice Mode</string>
+    <string name="practice_mode_desc">No timer • Instant feedback &amp; explanation</string>
+    <string name="exam_mode">Exam Mode</string>
+    <string name="exam_mode_desc">Timer enabled • Results after submit</string>
+    <string name="random_practice">Random Practice</string>
+    <string name="start_practice">Start Session</string>
+    <string name="check_answer">Check Answer</string>
+    <string name="finish_practice">Finish</string>
+    <string name="practice_summary">Practice Summary</string>
+
+    <!-- Analytics -->
+    <string name="analytics_title">Performance Analytics</string>
+    <string name="score_progression">Score Progression</string>
+    <string name="accuracy_trend">Accuracy Trend</string>
+    <string name="strongest_subjects">Strongest Subjects</string>
+    <string name="weakest_subjects">Needs Improvement</string>
+    <string name="actionable_insights">Actionable Insights</string>
+    <string name="no_analytics_yet">Complete at least one test to unlock real performance analytics and insights.</string>
+    <string name="frequently_incorrect">Frequently Incorrect Subjects</string>
+
+    <!-- Question Bank -->
+    <string name="question_bank_title">Question Bank</string>
+    <string name="search_hint">Search Marathi or English questions…</string>
+    <string name="export_bank">Export JSON</string>
+    <string name="publish_all_verified">Publish Verified</string>
+    <string name="edit_question">Edit Question</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="published">Published</string>
+    <string name="draft">Draft</string>
+
+    <!-- Profile & Settings -->
+    <string name="profile_title">Profile &amp; Settings</string>
+    <string name="appearance">Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="language">App Language</string>
+    <string name="lang_english">English</string>
+    <string name="lang_marathi">मराठी</string>
+    <string name="data_management">Question Bank &amp; Data</string>
+    <string name="reset_statistics">Reset Test Statistics</string>
+    <string name="reset_confirm_title">Reset All Test Statistics?</string>
+    <string name="reset_confirm_body">This will permanently delete all test attempts, response history, and analytics. Your imported questions and bookmarks will be preserved.</string>
+    <string name="reset">Reset</string>
+    <string name="offline_badge">100% Offline Ready</string>
+</resources>
